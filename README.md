@@ -1,4 +1,7 @@
 # Industrial AI – Predictive Maintenance & Anomaly Detection Platform
+## 🚀 Live Demo
+
+[Open Industrial AI Dashboard](https://industrial--ai.streamlit.app/)
 
 An end-to-end machine learning project for industrial equipment failure prediction, anomaly detection and explainable AI.
 
